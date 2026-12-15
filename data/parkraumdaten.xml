@@ -19,7 +19,7 @@
     </gmd:hierarchyLevel>
     <gmd:contact/>
     <gmd:dateStamp>
-        <gco:Date>2025-02-10</gco:Date>
+        <gco:Date>2026-12-15</gco:Date>
     </gmd:dateStamp>
     <gmd:metadataStandardName>
         <gco:CharacterString>ISO19115</gco:CharacterString>
@@ -69,9 +69,9 @@
             <gmd:abstract>
                 <gco:CharacterString>
                     &lt;p&gt;Vorliegender Datensatz wurde im eUVM-Forschungsprojekts 2022/23 erstellt. Der Datensatz umfasst alle Parkflächen im öffentlichen Straßenraum innerhalb des Berliner S-Bahnringes sowie ausgewählte, angrenzende Gebiete.&lt;/p&gt;
-                    &lt;p&gt;Die genaue Methodik zur Erfassung des vorliegenden Datensatzes finden Sie &lt;a href="https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrspolitik/forschungs-und-entwicklungsprojekte/laufende-projekte/euvm-1076914.php" target="_blank"&gt;hier&lt;/a&gt;.
+                    &lt;p&gt;Die genaue Methodik zur Erfassung des vorliegenden Datensatzes finden Sie &lt;a href="https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrspolitik/forschungs-und-entwicklungsprojekte/abgeschlossene-projekte/euvm-1649965.php#Methodik" target="_blank"&gt;hier&lt;/a&gt;.
                     Die Genauigkeit der Daten beträgt entsprechend der ausgeschriebenen Anforderungen mindestens 95 % (Stand Juli 2023). Aufgrund der Anforderung und der Größe des Datensatzes können vereinzelte Fehler nicht ausgeschlossen werden. Es ergeben sich keine Rechtsforderungen aus den Daten.
-                    Rückfragen zu Nutzungsrechten und größere Fehlermeldungen können an diese &lt;a href="mailto:benjamin.sternkopf@senmvku.berlin.de"&gt;E-Mail-Adresse&lt;/a&gt; gesendet werden.&lt;/p&gt;
+                    Rückfragen zu Nutzungsrechten und größere Fehlermeldungen können an diese &lt;a href="mailto:testfeldstadtverkehr@SenMVKU.berlin.de"&gt;E-Mail-Adresse&lt;/a&gt; gesendet werden.&lt;/p&gt;
                     &lt;p&gt;Die Daten können nach Parkplatz-Typen gefiltert werden:&lt;br/&gt;Wenn man den Datensatz links unter Themen bei Fachdaten im Datenbaum sieht, kann man auf das kleine Filtersymbol neben dem Namen klicken. Dann öffnet sich ein Fenster mit den gegebenen Filtermöglichkeiten.&lt;/p&gt;
                     &lt;p&gt;Außerdem ist es möglich Layer aus anderen Datensätzen, bspw. Bezirksgrenzen, Grenzen der Umweltzone (= S-Bahnring), Inrix-Daten der öffentlichen Parkhäuser etc. einzublenden.&lt;/p&gt;
                     &lt;p&gt;Um für typische Berliner Teilräume (Bezirks-, LOR-Grenzen o.ä.) die Ausgabe der Summe aller Parkplätze möglich zu machen, steht unter "Datensatz herunterladen" eine Excel-Tabelle zur Verfügung, die alle Polygone diesen Teilräumen zuordnet. Damit kann sich jeder über die Excel-Filterfunktionen die Tabelle so zusammenstellen, dass man sehr einfach die Summe der Parkplätze bestimmen kann.&lt;/p&gt;
@@ -134,7 +134,7 @@
                     <gmd:onLine>
                         <gmd:CI_OnlineResource>
                             <gmd:linkage>
-                                <gmd:URL>https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrspolitik/forschungs-und-entwicklungsprojekte/laufende-projekte/euvm-1076914.php</gmd:URL>
+                                <gmd:URL>https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/verkehrspolitik/forschungs-und-entwicklungsprojekte/abgeschlossene-projekte/euvm-1649965.php#Methodik</gmd:URL>
                             </gmd:linkage>
                             <gmd:name>
                                 <gco:CharacterString>Methodik Dokument</gco:CharacterString>
