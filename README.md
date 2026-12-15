@@ -16,5 +16,5 @@ Erforderlich sind
 
 ### Import der Daten in pycsw:
 ```
-> docker compose exec csw pycsw-admin.py -f /home/pycsw/pycsw.cfg -c load_records -p /home/pycsw/init-data -y
+>  docker compose exec csw /venv/bin/pycsw-admin.py load-records --config /home/pycsw/pycsw.yml --path /home/pycsw/init-data
 ```
